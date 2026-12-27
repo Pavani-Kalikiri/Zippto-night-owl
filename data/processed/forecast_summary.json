@@ -1,0 +1,76 @@
+{
+  "train_period": "2026-09-28 to 2026-11-08 (42 days)",
+  "test_period": "2026-11-09 to 2026-11-22 (14 days)",
+  "forecast_period": "2026-11-23 to 2026-12-20 (28 days)",
+  "best_model": "Ridge Regression",
+  "model_eval_city_day": {
+    "Seasonal Naive (lag-7)": {
+      "MAE": 9.66,
+      "RMSE": 13.44,
+      "MAPE_pct": 8.1
+    },
+    "Ridge Regression": {
+      "MAE": 10.61,
+      "RMSE": 13.32,
+      "MAPE_pct": 8.27
+    },
+    "Holt-Winters (Add)": {
+      "MAE": 10.72,
+      "RMSE": 14.33,
+      "MAPE_pct": 8.07
+    }
+  },
+  "model_eval_total_daily": {
+    "Seasonal Naive (lag-7)": {
+      "MAE": 19.36,
+      "RMSE": 27.33,
+      "MAPE_pct": 3.91
+    },
+    "Ridge Regression": {
+      "MAE": 23.49,
+      "RMSE": 26.66,
+      "MAPE_pct": 4.59
+    },
+    "Holt-Winters (Add)": {
+      "MAE": 24.54,
+      "RMSE": 27.78,
+      "MAPE_pct": 4.79
+    }
+  },
+  "total_prior_28d_actual": 14280.0,
+  "total_forecast_28d": 13434.0,
+  "city_summary": [
+    {
+      "city": "Bengaluru",
+      "forecast_28d_total": 4547.2,
+      "forecast_daily_avg": 162.4,
+      "ci95_low_total": 3783.3,
+      "ci95_high_total": 5311.0,
+      "prior_28d_actual": 4844.0
+    },
+    {
+      "city": "Gurugram",
+      "forecast_28d_total": 2441.1,
+      "forecast_daily_avg": 87.2,
+      "ci95_low_total": 2039.4,
+      "ci95_high_total": 2842.9,
+      "prior_28d_actual": 2567.0
+    },
+    {
+      "city": "Hyderabad",
+      "forecast_28d_total": 2173.0,
+      "forecast_daily_avg": 77.6,
+      "ci95_low_total": 1718.1,
+      "ci95_high_total": 2627.9,
+      "prior_28d_actual": 2451.0
+    },
+    {
+      "city": "Mumbai",
+      "forecast_28d_total": 4272.2,
+      "forecast_daily_avg": 152.6,
+      "ci95_low_total": 3255.2,
+      "ci95_high_total": 5289.2,
+      "prior_28d_actual": 4418.0
+    }
+  ]
+}

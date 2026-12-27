@@ -1,0 +1,22 @@
+# Virtual environment & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets & environment variables
+.env
+*.key
+
+# Large raw / generated database files (verify redistribution license before uploading)
+data/raw/*.csv
+data/processed/*.db
+data/processed/orders_delivered_clean.csv
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
